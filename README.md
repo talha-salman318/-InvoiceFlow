@@ -21,3 +21,6 @@ InvoiceFlow provides a convenient way to prepare professional invoices through a
 ---
 
 **Website:** https://invoice-flow318.netlify.app
+
+## Project Preview
+![InvoiceFlow Homepage](2.png)
